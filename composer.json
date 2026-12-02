@@ -1,0 +1,15 @@
+{
+    "name": "specstream/php-specstream-search",
+    "description": "Live web search, page extraction and the Google Custom Search, SerpApi and Bing APIs on SpecStream, with PHP curl only",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://specstream.ai/migrate/google-cse",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "SpecStream\\": "src/" }
+    }
+}
